@@ -1,0 +1,12 @@
+# Liste des Projets
+
+## 1. Système de Gestion d'Inventaire
+**Description:** Développement d'une application web pour gérer l'inventaire des produits, incluant le suivi des stocks, les alertes de réapprovisionnement et la génération de rapports.
+**Deadline:** 15 janvier 2026
+
+=======================================================================
+
+
+## 2. Application Mobile de Livraison
+**Description:** Création d'une application mobile native pour iOS et Android permettant aux utilisateurs de commander des repas et de suivre leurs livraisons en temps réel.
+**Deadline:** 28 février 2026
